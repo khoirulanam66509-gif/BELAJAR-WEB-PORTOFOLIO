@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Portofolio | Khoirul</title>
+    <link rel="stylesheet" href="style.css"/>
+    </head>
+    <body>
+        <nav>
+            <h1>Portofolio Saya</h1>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#about">Tentang Saya</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+        <section id="home" class="hero">
+            <h1>Halo, <span>Saya Khoirul Anam</span></h1>
+            <p>Web Developer | Progammer | Frontend & Backend</p>
+            <button onclick="scrollToContact()">Hubungi Saya</button>
+        </section>
+
+        <section id="about" class="section">
+            <h2>Tentang Saya</h2>
+            <p>Saya adalah seorang Web Developer yang mempunyai skill Fullsatck Developer</p>
+        </section>
+
+        <section id="projects" class="section">
+            <h2>Project</h2>
+            
+
+            <div class="projects-list">
+                <div class="card">
+                    <h3>Project 1</h3>
+                    <p>Website e-commerce sederhana menggunakan HTML, CSS, dan JavaScript.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Project 2</h3>
+                    <p>Website portofolio sederhana.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Project 3</h3>
+                    <p>Dashboard SIAKAD untuk membantu kegiatan belajar mengajar pada SMA 4 Nganjuk.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Kontak Saya</h2>
+
+            <form id="contactform">
+                <input type="text" placeholder="Masukan Nama" required/>
+                <input type="email" placeholder="Masukan email" required/>
+                <textarea placeholder="Tulis Pesan Anda" required></textarea>
+                <button type="submit">kirim</button>
+            </form>
+
+            <p id="message" class="message"></p>
+
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Khoirul Anam. All right reserved.</p>
+        </footer>
+        
+    </body>
+    <script src="./script.js"></script>
